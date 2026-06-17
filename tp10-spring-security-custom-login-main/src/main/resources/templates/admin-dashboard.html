@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Administrateur</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            margin-top: 80px;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            width: 400px;
+            margin: auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .badge {
+            display: inline-block;
+            background: #2b5797;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+        a {
+            color: #c0392b;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover { text-decoration: underline; }
+        .back-link { margin-top: 20px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <span class="badge">RÔLE : ADMIN</span>
+    <h2>🔧 Espace Administrateur</h2>
+    <p>Section réservée aux utilisateurs ayant le rôle <strong>ADMIN</strong>.</p>
+    <hr/>
+    <p>Vous avez accès à toutes les fonctionnalités d'administration.</p>
+    <div class="back-link">
+        <a th:href="@{/home}">← Retour à l'accueil</a>
+        &nbsp;|&nbsp;
+        <a th:href="@{/logout}">Déconnexion</a>
+    </div>
+</div>
+</body>
+</html>

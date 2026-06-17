@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            margin-top: 80px;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            width: 400px;
+            margin: auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        ul { list-style: none; padding: 0; }
+        ul li { margin: 10px 0; }
+        ul li a {
+            text-decoration: none;
+            color: #2b5797;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        ul li a:hover { text-decoration: underline; }
+        .btn-logout {
+            padding: 8px 20px;
+            border: none;
+            border-radius: 5px;
+            background: #c0392b;
+            color: white;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .btn-logout:hover { background: #962d22; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Bienvenue dans l'application sécurisée</h2>
+    <p>Connexion réussie ! Choisissez votre espace :</p>
+    <ul>
+        <li><a th:href="@{/user/dashboard}">🧑 Espace Utilisateur</a></li>
+        <li><a th:href="@{/admin/dashboard}">🔧 Espace Administrateur</a></li>
+    </ul>
+    <div class="logout-section">
+        <form th:action="@{/logout}" method="post">
+            <button type="submit" class="btn-logout">Se déconnecter</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>
